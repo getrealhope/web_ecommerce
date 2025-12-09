@@ -1,0 +1,17 @@
+node_modules
+dist
+npm-debug.log
+.env
+.env.local
+.env.*.local
+*.db
+*.sqlite
+.git
+.gitignore
+README.md
+.vscode
+.idea
+coverage
+*.test.ts
+*.spec.ts
+test
